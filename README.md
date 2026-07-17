@@ -2,12 +2,53 @@
 Record of journal club for nonlinear (& linear) dynamics of artificial/biological networks
 
 # Papers read 
+# 2026
+Marschall, O., Clark, D. G., & Litwin-Kumar, A. (2025). A theory of multi-task computation and task selection. bioRxiv, 2025.12.12.693832. https://doi.org/10.64898/2025.12.12.693832
+
+Ning, C., Fu, G., Zhang, Y.-Y., Meyniel, F., & Wang, L. (2026). Macaque prefrontal cortex integrates multiple components for metacognitive judgments of working memory. Neuron, 0(0). https://doi.org/10.1016/j.neuron.2025.11.014
+
+Dorrell, W., Latham, P. E., Behrens, T. E., & Whittington, J. (2026). An efficient computing theory of prefrontal structured working memory representations. bioRxiv, 2026.02.16.706126. https://doi.org/10.64898/2026.02.16.706126
+
+Pemberton, J., Chadderton, P., & Costa, R. P. (2024). Cerebellar-driven cortical dynamics can enable task acquisition, switching and consolidation. Nature Communications, 15(1), 10913.
+
+Tian, L. Y., Garzón, K. U., Rouse, A. G., Eldridge, M. A. G., Schieber, M. H., Wang, X.-J., & Freiwald, W. A. (2025). Neural representation of action symbols in primate frontal cortex. bioRxiv.org. https://doi.org/10.1101/2025.03.03.641276
+
+Tian, L. Y., Hanuska, D. J., Gupta, K. G., Liu, Y., Wang, X.-J., Tenenbaum, J. B., & Freiwald, W. A. (2026). Neural representation of action grammar structure in primate frontal cortex. bioRxiv. https://doi.org/10.64898/2026.01.18.700235
+
+Zhang, Y., Li, X., Shen, X., Li, F., Okazawa, G., Wang, L., & Min, B. (2026). Discovering novel circuit mechanisms in higher cognition through factor-centric recurrent neural network modeling. bioRxiv. https://doi.org/10.64898/2026.04.16.718933
+
+Kasenberg, D., Castro, P. S., Eckstein, M. K., Éltető, N., Dabney, W., Wang, C., & Miller, K. J. (2026). AI-discovered cognitive models reveal novel insights into human and animal learning. bioRxiv.org. https://doi.org/10.64898/2026.05.18.725921
+
+Pagan, M., Tang, V. D., Aoi, M. C., Pillow, J. W., Mante, V., Sussillo, D., & Brody, C. D. (2025). Individual variability of neural computations underlying flexible decisions. Nature, 639(8054), 421–429.
+
 # 2025
 Soldado-Magraner, J., Mante, V., & Sahani, M. (2023). Inferring context-dependent computations through linear approximations of prefrontal cortex dynamics. In bioRxiv (p. 2023.02.06.527389). https://doi.org/10.1101/2023.02.06.527389
 
 Oby, E. R., Degenhart, A. D., Grigsby, E. M., Motiwala, A., McClain, N. T., Marino, P. J., Yu, B. M., & Batista, A. P. (2025). Dynamical constraints on neural population activity. Nature Neuroscience, 1–11.
 
 El-Gaby, M., Harris, A. L., Whittington, J. C. R., Dorrell, W., Bhomick, A., Walton, M. E., Akam, T., & Behrens, T. E. J. (2024). A cellular basis for mapping behavioural structure. Nature, 1–10.
+
+Mollo, D. C., & Millière, R. (2023). The Vector Grounding Problem. In arXiv [cs.CL]. arXiv. http://arxiv.org/abs/2304.01481
+
+Kirsanov, A., Chou, C.-N., Cho, K., & Chung, S. (2025). The geometry of prompting: Unveiling distinct mechanisms of task adaptation in language models. In arXiv [cs.CL]. arXiv. http://arxiv.org/abs/2502.08009
+
+Thibeault, V., Allard, A., & Desrosiers, P. (2024). The low-rank hypothesis of complex systems. Nature Physics, 20(2), 294–302.
+
+Rao, R. P. N. (2024). A sensory-motor theory of the neocortex. Nature Neuroscience, 27(7), 1221–1235. https://www.nature.com/articles/s41593-024-01673-9
+
+van Meegen, A., & Sompolinsky, H. (2025). Coding schemes in neural networks learning classification tasks. Nature Communications, 16(1), 3354. https://www.nature.com/articles/s41467-025-58276-6
+
+Park, S., & Serences, J. T. (2025). Near-random connections support top-down feature-based attentional modulations in early sensory cortex. PLoS Computational Biology, 21(8), e1013396.
+
+Ostrow, M., Eisen, A., Kozachkov, L., & Fiete, I. (2023). Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamical Similarity Analysis. In arXiv [q-bio.NC]. arXiv. http://arxiv.org/abs/2306.10168
+
+Jensen, K. T., Doohan, P., Sablé-Meyer, M., Reinert, S., Baram, A., Akam, T., & Behrens, T. E. J. (2025). A mechanistic theory of planning in prefrontal cortex. In bioRxiv (p. 2025.09.23.677709). https://doi.org/10.1101/2025.09.23.677709
+
+Raut, R. V., Rosenthal, Z. P., Wang, X., Miao, H., Zhang, Z., Lee, J.-M., Raichle, M. E., Bauer, A. Q., Brunton, S. L., Brunton, B. W., & Kutz, J. N. (2025). Arousal as a universal embedding for spatiotemporal brain dynamics. Nature, 1–8.
+
+Oh, J., Farquhar, G., Kemaev, I., Calian, D. A., Hessel, M., Zintgraf, L., Singh, S., van Hasselt, H., & Silver, D. (2025). Discovering state-of-the-art reinforcement learning algorithms. Nature, 1–2.
+
+Srinath, R., Xu, Y., Ruff, D. A., Ni, A. M., Doiron, B., & Cohen, M. R. (2025). Guided by noise: Correlated variability channels task-relevant information in sensory neurons. bioRxiv.org. https://doi.org/10.1101/2025.08.13.669902
 
 # 2024
 Luo, T. Z., Kim, T. D., Gupta, D., Bondy, A. G., Kopec, C. D., Elliot, V. A., DePasquale, B., & Brody, C. D. (2023). Transitions in dynamical regime and neural mode underlie perceptual decision-making. bioRxiv : The Preprint Server for Biology. https://doi.org/10.1101/2023.10.15.562427
