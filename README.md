@@ -7,6 +7,9 @@ Record of journal club for nonlinear (& linear) dynamics of artificial/biologica
 - We take as long as each paper needs
 - Anyone can ask any question
 
+# Note
+- Some papers are listed more than once (we actually read them multiple times)
+
 # Papers read 
 # 2026
 Marschall, O., Clark, D. G., & Litwin-Kumar, A. (2025). A theory of multi-task computation and task selection. bioRxiv, 2025.12.12.693832. https://doi.org/10.64898/2025.12.12.693832
