@@ -21,6 +21,14 @@ Kasenberg, D., Castro, P. S., Eckstein, M. K., Éltető, N., Dabney, W., Wang, C
 
 Pagan, M., Tang, V. D., Aoi, M. C., Pillow, J. W., Mante, V., Sussillo, D., & Brody, C. D. (2025). Individual variability of neural computations underlying flexible decisions. Nature, 639(8054), 421–429.
 
+Huang, Y.-Y., Mehrke, L. S., Bernklau, T. W., Busse, L., & Jacob, S. N. (2026). Learning stabilizes temporal activity but not neuronal selectivity in prefrontal cortex. bioRxiv. https://doi.org/10.64898/2026.07.23.740357
+
+Xue, C., Markman, S. K., Chen, R., Kramer, L. E., & Cohen, M. R. (2026). Feature interference underlies a neuronal basis for the behavioral cost of task uncertainty. Nature Neuroscience. https://doi.org/10.1038/s41593-026-02430-w
+
+Javadzadeh, M., Schimel, M., Hofer, S. B., Ahmadian, Y., & Hennequin, G. (2026). Reciprocal connections dynamically build consensus between neocortical areas. Nature Neuroscience. https://doi.org/10.1038/s41593-026-02437-3
+
+Pereira-Obilinovic, U., Daie, K., Chen, S., Svoboda, K., & Darshan, R. (2025). Neural dynamics outside task-coding dimensions drive decision trajectories through transient amplification. bioRxiv. https://doi.org/10.1101/2025.11.20.689599
+
 # 2025
 Soldado-Magraner, J., Mante, V., & Sahani, M. (2023). Inferring context-dependent computations through linear approximations of prefrontal cortex dynamics. In bioRxiv (p. 2023.02.06.527389). https://doi.org/10.1101/2023.02.06.527389
 
